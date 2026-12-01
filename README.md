@@ -1,7 +1,8 @@
-## Showdown Game Review Feedback
+# Showdown Game Review Feedback
 
-Uses files from laplaceAI, by influxion. repo: https://github.com/influxtion/Laplace-Pokemon-Showdown-AI
+Uses files from laplaceAI, by influxion. repo: https://github.com/influxtion/Laplace-Pokemon-Showdown-AI. Currently only meant to provide played moves against poke-engine preferred moves. Will add support for LLM-provided descriptive breakdown.
 
+## Files
 ```replay_loader.py```:    replay + team sheet -> poke-env Battle for one player (not fed yet)
 
 ```engine_state.py```:     feeds the log; at every decision puts the Battle in live-game form
